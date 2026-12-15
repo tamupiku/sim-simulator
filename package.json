@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@fontsource-variable/noto-sans-jp": "5.3.2",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint-config-next": "16.5.1",
+    "lucide-react": "1.91.0",
+    "next": "16.5.1",
+    "postcss": "8.5.35",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16"
+  },
+  "private": true,
+  "name": "sim-kurabe",
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "build:pages": "node scripts/build-pages.mjs",
+    "start": "next start",
+    "lint": "eslint src tests",
+    "test": "tsx --test tests/unit.ts",
+    "typecheck": "tsc --noEmit",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "eslint": "9.39.2",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3"
+  }
+}
